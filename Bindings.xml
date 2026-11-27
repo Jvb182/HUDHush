@@ -1,0 +1,11 @@
+<Bindings>
+    <Binding name="QUIETCOMBAT_TOGGLE" category="BINDING_HEADER_QUIETCOMBAT">
+        if HUDHush and HUDHush.ToggleEnabled then HUDHush.ToggleEnabled() end
+    </Binding>
+    <Binding name="QUIETCOMBAT_PEEK" category="BINDING_HEADER_QUIETCOMBAT" runOnUp="true">
+        if HUDHush and HUDHush.SetPeek then HUDHush.SetPeek(keystate == "down") end
+    </Binding>
+    <Binding name="QUIETCOMBAT_CHAT" category="BINDING_HEADER_QUIETCOMBAT">
+        if HUDHush and HUDHush.ChatToggle then HUDHush.ChatToggle() end
+    </Binding>
+</Bindings>

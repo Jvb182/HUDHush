@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: HUD Hush
+## Notes: Choose which UI elements disappear outside combat. Mouseover to reveal.
+## Author: Warlock
+## Version: 1.9.0
+## IconTexture: Interface\AddOns\HUDHush\Textures\HUDHushIcon
+## SavedVariables: HUDHushDB
+## DefaultState: enabled
+## OptionalDeps: FlareUI, HorizonBar, Taskboard, Questboard, Recoup, FelCovenant
+Core.lua
+Options.lua
+Minimap.lua
+Vitals.lua
+Picker.lua
+Chat.lua
+ChatOptions.lua

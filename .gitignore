@@ -1,0 +1,8 @@
+backups/
+migration/
+releases/
+tests/
+tools/
+branding/
+*.zip
+install.ps1
